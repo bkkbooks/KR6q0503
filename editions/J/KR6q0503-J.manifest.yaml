@@ -19,7 +19,7 @@ metadata:
     short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0503_000-J.yaml, hash: 'sha256:d3f06ab48e45058ab482c1e0e2e74d96ba6d9f17936ee1205c8e84360412c80d'}
+  - {seq: 0, filename: KR6q0503_000-J.yaml, hash: 'sha256:7d67b8a5fee4df2fe4386903408fb7e53bd56f6cf6b4b514fef1f8b84cc8d5c1'}
   - {seq: 1, filename: KR6q0503_001-J.yaml, hash: 'sha256:357939170e793a754ebdabc4c2748351a605e95d1b639172e31ef03fbf422dec'}
   - {seq: 2, filename: KR6q0503_002-J.yaml, hash: 'sha256:0e81270ce2aec88733bbca14d35e04332bf9e8f32fbc82f7f6afd3530c06f22d'}
   - {seq: 3, filename: KR6q0503_003-J.yaml, hash: 'sha256:8827e885f0c23dbd622fab2c5da75d6109b70779de9366d16e06054f6ae598a7'}
@@ -27,7 +27,7 @@ assets:
   - {seq: 5, filename: KR6q0503_005-J.yaml, hash: 'sha256:4706a6770816d506c16aa74e3d923c2ae21ef9bd8a6aeaaece9e41b36f124279'}
   - {seq: 6, filename: KR6q0503_006-J.yaml, hash: 'sha256:42a885a40621689de931fbef1ebae2a5402c57d44e5d1aecd187725b171ab701'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0503_000-J.markers.yaml, hash: 'sha256:96c941c5fc4b7002458bf291c16580dd11488314acd5b8698d022fe67378ea5f'}
+  - {seq: 0, role: markers, filename: assets/KR6q0503_000-J.markers.yaml, hash: 'sha256:f6dc41ddfc91bdb53fec6977272bfe00cbdeaad927ae5b4bd540830eec72f03e'}
   - {seq: 1, role: markers, filename: assets/KR6q0503_001-J.markers.yaml, hash: 'sha256:03cca3d898addb9566f7b54d924cb99bd518504a9ae71384d17064c342ed8a5e'}
   - {seq: 2, role: markers, filename: assets/KR6q0503_002-J.markers.yaml, hash: 'sha256:89061db6b60911c2af773546db113e85917468c845081697bad9b54b9712d33a'}
   - {seq: 3, role: markers, filename: assets/KR6q0503_003-J.markers.yaml, hash: 'sha256:cdc2fed763bbfddf87b152d6ca94b9c20d28416556eae1a4c762d9ad96cf6285'}
@@ -39,7 +39,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0503_J_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -49,7 +49,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0503_J_000-mulu-2
     span:
-    - front
+    - body
     - 0
     - 0
   label: 吳偉業序
@@ -59,7 +59,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0503_J_000-mulu-3
     span:
-    - front
+    - body
     - 428
     - 428
   label: 錢廣居序
@@ -69,7 +69,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0503_J_000-mulu-4
     span:
-    - front
+    - body
     - 876
     - 876
   label: 目錄
@@ -79,7 +79,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0503_J_000-mulu-5
     span:
-    - front
+    - body
     - 933
     - 933
   label: 公啟
@@ -2105,4 +2105,4 @@ table_of_contents:
   label: 塔銘
   type: mulu
   level: 1
-hash: sha256:9ad2e81e5368ab207252f9ab533ad78d9f3d5c27f06fdefb8d9edab7a4f5c9ec
+hash: sha256:c60a75f5571b59f0c052581f9773e43c211a93bfcd381b0eac71a71fa0280d6f
